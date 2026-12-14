@@ -1,0 +1,398 @@
+[
+  {
+    "sku": "HAM-KUL",
+    "name": "HAMBURGER KÜLLAHI",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "DUR-KUL",
+    "name": "DÜRÜM KÜLLAHI",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "YAR-KUL",
+    "name": "YARIM EKMEK KÜLLAHI",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "HMB-2",
+    "name": "2'Lİ HAMBURGER KÜLLAH",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "HMB-4",
+    "name": "4'LÜ HAMBURGER KÜLLAH",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "TOS-TOR",
+    "name": "TOST TORBASI",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "KAG-POS",
+    "name": "KAĞIT POŞET",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "YPK-2",
+    "name": "2'LÜ YAĞLI PAKET KAĞIDI",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "YPK-4",
+    "name": "4'LÜ YAĞLI PAKET KAĞIDI",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "KOF-KAG",
+    "name": "BEYAZ HAMBURGER KÖFTE KAĞIDI",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "KURDAN",
+    "name": "KÜRDAN",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "KAR-BAR",
+    "name": "KARTON BARDAK",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "KAPAK",
+    "name": "KAPAK",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "PIPET",
+    "name": "PİPET",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "POS-BUY",
+    "name": "BÜYÜK POŞET",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "POS-KUC",
+    "name": "KÜÇÜK POŞET",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "KOL-MEN",
+    "name": "KOLONYALI MENDİL",
+    "category": "Sarf",
+    "unit": "adet"
+  },
+  {
+    "sku": "PID-UZU",
+    "name": "PİDE UZUN KUTU",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "PID-KAR",
+    "name": "PİDE KARE KUTU",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "PEC-KAR",
+    "name": "PEÇETE (KARE)",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "TAB-KAG",
+    "name": "TABAK KAĞIDI",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "TUV-KAG",
+    "name": "TUVALET KAĞIDI",
+    "category": "Sarf",
+    "unit": "adet"
+  },
+  {
+    "sku": "DISPEN",
+    "name": "DİSPENSER",
+    "category": "Sarf",
+    "unit": "adet"
+  },
+  {
+    "sku": "HAV-PEC",
+    "name": "HAVLU PEÇETE",
+    "category": "Sarf",
+    "unit": "adet"
+  },
+  {
+    "sku": "COP-TOR",
+    "name": "BÜYÜK BOY ÇÖP TORBASI",
+    "category": "Temizlik",
+    "unit": "adet"
+  },
+  {
+    "sku": "SEK-5KG",
+    "name": "ŞEKER 5KG BALKÜPÜ",
+    "category": "Gıda",
+    "unit": "adet"
+  },
+  {
+    "sku": "NISASTA",
+    "name": "NİŞASTA",
+    "category": "Gıda",
+    "unit": "adet"
+  },
+  {
+    "sku": "NAN-SEK",
+    "name": "NANELİ ŞEKER",
+    "category": "Gıda",
+    "unit": "adet"
+  },
+  {
+    "sku": "CAY",
+    "name": "ÇAY",
+    "category": "Gıda",
+    "unit": "adet"
+  },
+  {
+    "sku": "CAM-SU",
+    "name": "ÇAMAŞIR SUYU",
+    "category": "Temizlik",
+    "unit": "adet"
+  },
+  {
+    "sku": "PORCOZ",
+    "name": "PORÇÖZ",
+    "category": "Temizlik",
+    "unit": "adet"
+  },
+  {
+    "sku": "YAGCOZ",
+    "name": "YAĞÇÖZ",
+    "category": "Temizlik",
+    "unit": "adet"
+  },
+  {
+    "sku": "LAV-AC",
+    "name": "LAVABO AÇ",
+    "category": "Temizlik",
+    "unit": "adet"
+  },
+  {
+    "sku": "CIR-SOS",
+    "name": "ÇIRPACAK SOS İÇİN",
+    "category": "Sarf",
+    "unit": "adet"
+  },
+  {
+    "sku": "YKR-5630",
+    "name": "YAZAR KASA RULO (56X30)",
+    "category": "Ambalaj",
+    "unit": "rulo"
+  },
+  {
+    "sku": "POS-5620",
+    "name": "POS RULO (56X20)",
+    "category": "Ambalaj",
+    "unit": "rulo"
+  },
+  {
+    "sku": "YAZ-RUL",
+    "name": "YAZICI RULOSU",
+    "category": "Ambalaj",
+    "unit": "rulo"
+  },
+  {
+    "sku": "TULBENT",
+    "name": "TÜLBENT",
+    "category": "Sarf",
+    "unit": "adet"
+  },
+  {
+    "sku": "USTUPU",
+    "name": "ÜSTÜPÜ",
+    "category": "Sarf",
+    "unit": "adet"
+  },
+  {
+    "sku": "FOLYO",
+    "name": "FOLYO",
+    "category": "Ambalaj",
+    "unit": "rulo"
+  },
+  {
+    "sku": "STREC",
+    "name": "STREÇ",
+    "category": "Ambalaj",
+    "unit": "rulo"
+  },
+  {
+    "sku": "CAM-BAR",
+    "name": "CAM BARDAK",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "KOK-BAR",
+    "name": "KOKTEYL BARDAK",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "TABAK",
+    "name": "TABAK",
+    "category": "Ambalaj",
+    "unit": "adet"
+  },
+  {
+    "sku": "COLA",
+    "name": "COLA",
+    "category": "İçecek",
+    "unit": "adet"
+  },
+  {
+    "sku": "FANTA",
+    "name": "FANTA",
+    "category": "İçecek",
+    "unit": "adet"
+  },
+  {
+    "sku": "ZERO",
+    "name": "ZERO",
+    "category": "İçecek",
+    "unit": "adet"
+  },
+  {
+    "sku": "DIET",
+    "name": "DİET",
+    "category": "İçecek",
+    "unit": "adet"
+  },
+  {
+    "sku": "SPRITE",
+    "name": "SPRITE",
+    "category": "İçecek",
+    "unit": "adet"
+  },
+  {
+    "sku": "CAP-KAR",
+    "name": "CAPPY KARIŞIK",
+    "category": "İçecek",
+    "unit": "adet"
+  },
+  {
+    "sku": "CAP-VIS",
+    "name": "CAPPY VİŞNE",
+    "category": "İçecek",
+    "unit": "adet"
+  },
+  {
+    "sku": "CAP-SEF",
+    "name": "CAPPY ŞEFTALİ",
+    "category": "İçecek",
+    "unit": "adet"
+  },
+  {
+    "sku": "FUS-SEF",
+    "name": "FUSE TEA ŞEFTALİ",
+    "category": "İçecek",
+    "unit": "adet"
+  },
+  {
+    "sku": "FUS-LIM",
+    "name": "FUSE TEA LİMON",
+    "category": "İçecek",
+    "unit": "adet"
+  },
+  {
+    "sku": "SU",
+    "name": "SU",
+    "category": "İçecek",
+    "unit": "adet"
+  },
+  {
+    "sku": "SODA",
+    "name": "SODA",
+    "category": "İçecek",
+    "unit": "adet"
+  },
+  {
+    "sku": "SUNGER",
+    "name": "SÜNGER",
+    "category": "Temizlik",
+    "unit": "adet"
+  },
+  {
+    "sku": "SCO-BRI",
+    "name": "SCOTCH BRİTE",
+    "category": "Temizlik",
+    "unit": "adet"
+  },
+  {
+    "sku": "BUL-TEL",
+    "name": "BULAŞIK TELİ",
+    "category": "Temizlik",
+    "unit": "adet"
+  },
+  {
+    "sku": "AYR-SUZ",
+    "name": "AYRAN SÜZGEÇ",
+    "category": "Sarf",
+    "unit": "adet"
+  },
+  {
+    "sku": "CIR-AYR",
+    "name": "ÇIRPICAK AYRAN",
+    "category": "Sarf",
+    "unit": "adet"
+  },
+  {
+    "sku": "UN",
+    "name": "UN",
+    "category": "Gıda",
+    "unit": "adet"
+  },
+  {
+    "sku": "MASKE",
+    "name": "MASKE",
+    "category": "Sarf",
+    "unit": "adet"
+  },
+  {
+    "sku": "DEZ-EL",
+    "name": "DEZENFEKTAN EL",
+    "category": "Temizlik",
+    "unit": "adet"
+  },
+  {
+    "sku": "DEZ-YER",
+    "name": "DEZENFEKTAN YER",
+    "category": "Temizlik",
+    "unit": "adet"
+  },
+  {
+    "sku": "YAG",
+    "name": "YAĞ",
+    "category": "Gıda",
+    "unit": "adet"
+  }
+]
